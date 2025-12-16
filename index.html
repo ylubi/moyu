@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>摸鱼黄历 - 每日摸鱼指南，工作休闲两不误</title>
+    <meta name="description" content="摸鱼黄历 - 专业的摸鱼日历应用，提供每日摸鱼指数、宜忌事项、幸运数字和摸鱼氛围。帮助你在工作中找到最佳摸鱼时机，工作休闲两不误。">
+    <meta name="keywords" content="摸鱼,黄历,日历,工作,休闲,摸鱼指数,幸运数字,宜忌事项">
+    <meta name="author" content="摸鱼黄历">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="摸鱼黄历 - 每日摸鱼指南">
+    <meta property="og:description" content="专业的摸鱼日历应用，提供每日摸鱼指数、宜忌事项、幸运数字和摸鱼氛围。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://example.com">
+    <meta property="og:image" content="https://example.com/og-image.jpg">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="摸鱼黄历 - 每日摸鱼指南">
+    <meta name="twitter:description" content="专业的摸鱼日历应用，提供每日摸鱼指数、宜忌事项、幸运数字和摸鱼氛围。">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="https://wd.j3bmw.xyz/script.js" data-website-id="cfe696b9-471e-41b4-87a4-0ce7afaed516"></script>
+</head>
+<body>
+    <div class="calendar-container">
+        <h1 class="title">摸鱼黄历</h1>
+        
+        <div class="date-section">
+            <div class="solar-date" id="solarDate"></div>
+            <div class="lunar-date" id="lunarDate"></div>
+            <div class="festival" id="festival"></div>
+            <div class="zodiac" id="zodiac"></div>
+        </div>
+        
+        <div class="nav-section">
+            <button id="prevDay" class="nav-btn">上一天</button>
+            <button id="todayBtn" class="nav-btn">本月</button>
+            <button id="nextDay" class="nav-btn">下一天</button>
+        </div>
+        
+        <!-- 日历选择器 -->
+        <div id="calendarPicker" class="calendar-picker hidden">
+            <div class="calendar-header">
+                <button id="prevMonth" class="month-nav-btn">‹</button>
+                <div class="current-month" id="currentMonth"></div>
+                <button id="nextMonth" class="month-nav-btn">›</button>
+                <button id="closeCalendar" class="close-btn">×</button>
+            </div>
+            <div class="calendar-body">
+                <div class="weekdays">
+                    <div class="weekday">日</div>
+                    <div class="weekday">一</div>
+                    <div class="weekday">二</div>
+                    <div class="weekday">三</div>
+                    <div class="weekday">四</div>
+                    <div class="weekday">五</div>
+                    <div class="weekday">六</div>
+                </div>
+                <div class="days" id="days"></div>
+            </div>
+        </div>
+        <!-- 遮罩层 -->
+        <div id="overlay" class="overlay hidden"></div>
+        
+        <div class="auspicious-section">
+            <div class="auspicious">
+                <h3>宜</h3>
+                <div class="content" id="auspiciousContent"></div>
+            </div>
+            <div class="inauspicious">
+                <h3>忌</h3>
+                <div class="content" id="inauspiciousContent"></div>
+            </div>
+        </div>
+        
+        <div class="weather-section">
+            <div class="weather" id="weather"></div>
+        </div>
+        
+        <div class="extra-info-section">
+            <div class="info-item">
+                <div class="label">摸鱼指数</div>
+                <div class="value" id="fishIndex"></div>
+            </div>
+            <div class="info-item">
+                <div class="label">幸运数字</div>
+                <div class="value" id="luckyNumber"></div>
+            </div>
+            <div class="info-item">
+                <div class="label">幸运颜色</div>
+                <div class="value" id="luckyColor"></div>
+            </div>
+            <div class="info-item">
+                <div class="label">时辰运势</div>
+                <div class="value" id="hourlyLuck"></div>
+            </div>
+        </div>
+        
+        <div class="quote-section">
+            <div class="quote" id="quote"></div>
+        </div>
+    </div>
+    
+    <!-- 结构化数据（Schema） -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "摸鱼黄历",
+        "description": "专业的摸鱼日历应用，提供每日摸鱼指数、宜忌事项、幸运数字和摸鱼氛围",
+        "applicationCategory": "LifestyleApplication",
+        "operatingSystem": "Any",
+        "author": {
+            "@type": "Organization",
+            "name": "摸鱼黄历"
+        },
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "CNY"
+        },
+        "featureList": [
+            "每日摸鱼指数",
+            "宜忌事项推荐", 
+            "幸运数字和颜色",
+            "摸鱼氛围评估",
+            "农历日期显示",
+            "节假日提醒"
+        ]
+    }
+    </script>
+    
+    <script src="app.js"></script>
+</body>
+</html>
